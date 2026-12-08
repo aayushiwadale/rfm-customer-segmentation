@@ -5,7 +5,7 @@ An end-to-end data analytics pipeline that ingests banking transactions into **O
 ~~~text
 rfm-customer-segmentation/
 ├── 01_Data/
-│   ├── raw/                  # Original banking transaction dataset (2,512 txns, 495 accounts)
+│   ├── Raw Data/                  # Original banking transaction dataset (2,512 txns, 495 accounts)
 │   └── processed/            # Clean CSV snapshot exported from Oracle view (segment_revenue.csv)
 ├── 02_SQL/
 │   ├── create_bank_transactions.sql
